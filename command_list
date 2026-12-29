@@ -2,4 +2,7 @@ git config --global user.name "Kumaragit_Linux"
 git config --global user.email "kskomaravolu@gmail.com"
 git status 
 git add .
-git commit -m "Week1 complete: CLI workbench with 4 AI tasks"
+git commit -m "Week 1 complete: CLI workbench with 4 AI tasks"
+gh --version
+gh auth login
+gh auth status
