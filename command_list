@@ -3,6 +3,7 @@ git config --global user.email "kskomaravolu@gmail.com"
 git status 
 git add .
 git commit -m "Week 1 complete: CLI workbench with 4 AI tasks"
+git push origin main
 gh --version
 gh auth login
 gh auth status
