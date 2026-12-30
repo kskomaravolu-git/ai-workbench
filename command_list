@@ -6,3 +6,5 @@ git commit -m "Week 1 complete: CLI workbench with 4 AI tasks"
 gh --version
 gh auth login
 gh auth status
+find app -type f | sort
+uvicorn app.main:app --reload
